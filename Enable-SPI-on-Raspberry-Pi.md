@@ -2,7 +2,7 @@
 
 One mode to enable the SPI (Serial Peripheral Interface) is to use the raspi-config command.
 
-SSH into the Pi or if you are already within the graphic desktop environment open a terminal window and issue the following command:
+SSH into the Pi or if you are already within the graphic desktop open a terminal window and issue the following command:
 
 <pre>sudo raspi-config</pre>
 
