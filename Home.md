@@ -3,6 +3,7 @@
 
 Welcome to the RaspiGFX wiki!
 
-* How to enable SPI on Raspberry Pi
+* [How to enable SPI on Raspberry Pi](https://github.com/wiredolphin/RaspiGFX/wiki/Enable-SPI-on-Raspberry-Pi)
+
 
 
